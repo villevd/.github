@@ -1,10 +1,6 @@
 **Français** | [English](README.en.md)
 
-# VVD — Ville de Val-d'Or
-
-Les outils numériques de la **Ville de Val-d'Or**, conçus par [Alexandre D. Roberge](https://alderoberge.com). Chacun est né d'une frustration concrète au travail. Les projets sont classés du plus important et du plus abouti au moins avancé.
-
-**Légende :** 🟢 En développement actif · ⚪ Inactif · classement = importance + complétude (sur 10)
+# VVD, Ville de Val-d'Or
 
 | # | Projet | Description | Capture d'écran |
 | --- | --- | --- | --- |

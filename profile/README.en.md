@@ -1,10 +1,6 @@
 [Français](README.md) | **English**
 
-# VVD — Ville de Val-d'Or
-
-The digital tools of the **Ville de Val-d'Or**, built by [Alexandre D. Roberge](https://alderoberge.com). Each one started from a small, concrete frustration at work. Projects are ranked from most important and most complete to least advanced.
-
-**Legend:** 🟢 In active development · ⚪ Inactive · rank = importance + completeness (out of 10)
+# VVD, Ville de Val-d'Or
 
 | # | Project | Description | Screenshot |
 | --- | --- | --- | --- |
