@@ -1,3 +1,4 @@
-<!-- lang -->[Français](README.md) | **English**
+<!-- lang -->
+[Français](README.md) | **English**
 
 # .github
